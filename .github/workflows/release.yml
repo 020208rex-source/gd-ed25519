@@ -163,6 +163,9 @@ jobs:
       - name: Setup Emscripten
         if: matrix.platform == 'web'
         uses: mymindstorm/setup-emsdk@v14
+        with:
+          # unpinned "latest" emsdk breaks godot-cpp (realloc undeclared); 3.1.64 is what Godot 4.x web builds use
+          version: 3.1.64
 
       - name: Setup Android NDK
         if: matrix.platform == 'android'
