@@ -60,6 +60,8 @@ elif platform == "windows":
 elif platform == "macos":
     out_folder = "osx"
 elif platform == "android":
+    # Android export only packs native libraries whose file name starts with "lib"
+    lib_name = "lib" + lib_name
     if arch == "arm64":
         out_folder = "androidarm64"
     elif arch == "x86_64":
