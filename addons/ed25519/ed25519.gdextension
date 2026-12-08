@@ -5,10 +5,10 @@ compatibility_minimum = 4.4
 
 [libraries]
 
-android.debug.arm64 = "res://addons/ed25519/androidarm64/ed25519.android.template_debug.arm64.so"
-android.release.arm64 = "res://addons/ed25519/androidarm64/ed25519.android.template_release.arm64.so"
-android.debug.x86_64 = "res://addons/ed25519/androidx64/ed25519.android.template_debug.x86_64.so"
-android.release.x86_64 = "res://addons/ed25519/androidx64/ed25519.android.template_release.x86_64.so"
+android.debug.arm64 = "res://addons/ed25519/androidarm64/libed25519.android.template_debug.arm64.so"
+android.release.arm64 = "res://addons/ed25519/androidarm64/libed25519.android.template_release.arm64.so"
+android.debug.x86_64 = "res://addons/ed25519/androidx64/libed25519.android.template_debug.x86_64.so"
+android.release.x86_64 = "res://addons/ed25519/androidx64/libed25519.android.template_release.x86_64.so"
 linux.debug.arm64 = "res://addons/ed25519/linuxarm64/ed25519.linux.template_debug.arm64.so"
 linux.release.arm64 = "res://addons/ed25519/linuxarm64/ed25519.linux.template_release.arm64.so"
 linux.debug.x86_64 = "res://addons/ed25519/linux64/ed25519.linux.template_debug.x86_64.so"
